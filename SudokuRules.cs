@@ -27,7 +27,7 @@ namespace Sudoku
                 for (int j = 0; j < 3; j++)
                 {
                     if (j == zeile) continue;
-                    if (arr[spalte - (spalte % 3) + i, zeile - (zeile % 3) + j] == wert) return false; //return was?
+                    if (arr[spalte - (spalte % 3) + i, zeile - (zeile % 3) + j] == wert) return false;
                 }
             }
             return true;

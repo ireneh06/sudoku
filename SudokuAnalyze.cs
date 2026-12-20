@@ -8,7 +8,7 @@ namespace Sudoku
             int[,] PossibleMoves = new int[81, 10];
             int[] bestPos = new int[3];
             int tmpval = 0;
-            bestPos[0] = 0; // Index
+            bestPos[0] = 0;
             bestPos[1] = int.MaxValue;
             bestPos[2] = 0;
 
@@ -16,7 +16,7 @@ namespace Sudoku
             {
                 if (field[i / 9, i % 9] == 0)
                 {
-                    for (int val = 1; val <= 9; val++) //val = 1 statt 0
+                    for (int val = 1; val <= 9; val++)
                     {
                         if (CheckMove((i % 9), (i / 9), val, field))
                         {

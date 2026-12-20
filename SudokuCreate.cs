@@ -34,13 +34,13 @@ namespace Sudoku
                 {
                     for (int j = 0; j < 3; j++)
                     {
-                        OutputField[spalte - (spalte % 3) + i, zeile - (zeile % 3) + j] = ShuffledArray[i*j];//!richtig?
+                        OutputField[spalte - (spalte % 3) + i, zeile - (zeile % 3) + j] = ShuffledArray[i*j];
                     }
                 }
             }
 
             Sudoku.Solve(0, 0, 0, OutputField, ref counter, ref solved, 1);
-            OutputField = solutions[0]; //??
+            OutputField = solutions[0];
             n = 81 - fieldsLeft;
             Array.Copy(OutputField, tmp, OutputField.Length);
 
@@ -61,7 +61,7 @@ namespace Sudoku
                 else Array.Copy(OutputField, tmp, OutputField.Length);
 
             } while (n >= 0);
-            return OutputField; //einrücken?
+            return OutputField;
         }
     }
 }

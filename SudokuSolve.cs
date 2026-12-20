@@ -7,7 +7,7 @@ namespace Sudoku
     public partial class Sudoku
     {
         public static List<int[,]> solutions = new List<int[,]>();
-        public static int[,] Solve(int wert, int px, int py, int[,] field, ref int counter, ref int solved, int mode) //?
+        public static int[,] Solve(int wert, int px, int py, int[,] field, ref int counter, ref int solved, int mode)
         {
             if (mode == 1 && solved >= 1) return null;
             if (mode == 2 && solved >= 2) return null;
@@ -23,9 +23,9 @@ namespace Sudoku
                 {
                     if (y == 0 && x == 0)
                     {
-                        int[] BestPos = Anaylze(workerField); //Sudoko.Analyze
+                        int[] BestPos = Anaylze(workerField); 
                         
-                        y = (BestPos[0] % 9); //Klammern
+                        y = (BestPos[0] % 9);
                         x = (BestPos[0] / 9);
                         if (BestPos[1] == 1)
                         {
@@ -35,7 +35,7 @@ namespace Sudoku
                     }
                     if (workerField[x, y] == 0)
                     {
-                        for (int val = bestVal; val <= 9; val++) //=bestVal statt 0
+                        for (int val = bestVal; val <= 9; val++) 
                         {
                             if (chkSkip || CheckMove(y, x, val, workerField))
                             {
