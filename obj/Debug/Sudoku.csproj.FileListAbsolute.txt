@@ -1,0 +1,8 @@
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\obj\Debug\Sudoku.csproj.AssemblyReference.cache
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\obj\Debug\Sudoku.csproj.SuggestedBindingRedirects.cache
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\obj\Debug\Sudoku.csproj.CoreCompileInputs.cache
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\bin\Debug\Sudoku.exe.config
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\bin\Debug\Sudoku.exe
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\bin\Debug\Sudoku.pdb
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\obj\Debug\Sudoku.exe
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 3\HCIN\Windows Forms\Sudoku\obj\Debug\Sudoku.pdb
